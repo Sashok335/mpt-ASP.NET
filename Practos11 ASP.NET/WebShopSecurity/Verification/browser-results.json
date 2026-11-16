@@ -1,0 +1,129 @@
+{
+  "success": true,
+  "checks": [
+    {
+      "testId": "sign-in",
+      "route": "/api/auth/register",
+      "method": "POST",
+      "status": 201
+    },
+    {
+      "testId": "my-profile",
+      "route": "/api/profiles/me",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "testId": "without-token",
+      "route": "/api/profiles/me",
+      "method": "GET",
+      "status": 401
+    },
+    {
+      "testId": "admin-users",
+      "route": "/api/users",
+      "method": "GET",
+      "status": 403
+    },
+    {
+      "testId": "sign-in",
+      "route": "/api/auth/register",
+      "method": "POST",
+      "status": 201
+    },
+    {
+      "testId": "owner-profile",
+      "route": "/api/profiles/29",
+      "method": "GET",
+      "status": 403
+    },
+    {
+      "testId": "patch-profile",
+      "route": "/api/profiles/29",
+      "method": "PATCH",
+      "status": 403
+    },
+    {
+      "testId": "owner-profile",
+      "route": "/api/profiles/28",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "testId": "patch-profile",
+      "route": "/api/profiles/28",
+      "method": "PATCH",
+      "status": 204
+    },
+    {
+      "testId": "catalog",
+      "route": "/api/products",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "testId": "reserve",
+      "route": "/api/reservations/reserve",
+      "method": "POST",
+      "status": 201
+    },
+    {
+      "testId": "cancel-reservation",
+      "route": "/api/reservations/37/cancel",
+      "method": "POST",
+      "status": 403
+    },
+    {
+      "testId": "cancel-reservation",
+      "route": "/api/reservations/37/cancel",
+      "method": "POST",
+      "status": 204
+    },
+    {
+      "testId": "sign-in",
+      "route": "/api/auth/login",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "testId": "sign-in",
+      "route": "/api/auth/login",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "testId": "admin-users",
+      "route": "/api/users",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "testId": "owner-profile",
+      "route": "/api/profiles/29",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "testId": "patch-profile",
+      "route": "/api/profiles/29",
+      "method": "PATCH",
+      "status": 204
+    },
+    {
+      "testId": "cors-denied-browser",
+      "origin": "http://localhost:5174",
+      "result": "browser blocked response",
+      "consoleError": "Access to fetch at 'http://localhost:5386/api/products?page=1&pageSize=50' from origin 'http://localhost:5174' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource."
+    },
+    {
+      "testId": "session-reload",
+      "result": "token persisted and protected profile returned 200"
+    }
+  ],
+  "preflights": [],
+  "corsBlockedInBrowser": true,
+  "frontend": "React",
+  "allowedOrigin": "http://localhost:5173",
+  "deniedOrigin": "http://localhost:5174",
+  "apiOrigin": "http://localhost:5386"
+}

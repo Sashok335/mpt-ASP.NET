@@ -1,0 +1,890 @@
+{
+  "success": true,
+  "checks": [
+    {
+      "method": "POST",
+      "route": "/api/auth/login",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/auth/register",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/api/auth/register",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/api/auth/register",
+      "status": 400
+    },
+    {
+      "method": "POST",
+      "route": "/api/auth/register",
+      "status": 409
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/me",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/24",
+      "status": 403
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/profiles/24",
+      "status": 403
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/profiles/23",
+      "status": 204
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/profiles/23",
+      "status": 400
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/24",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/profiles/24",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/roles",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/roles",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "route": "/api/users",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/users",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "route": "/api/carts",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/carts",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "route": "/api/cartitems",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/cartitems",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "route": "/api/orders",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/orders",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "route": "/api/orderitems",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/orderitems",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "route": "/api/reservations",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/reservations",
+      "status": 403
+    },
+    {
+      "method": "POST",
+      "route": "/api/products",
+      "status": 403
+    },
+    {
+      "method": "POST",
+      "route": "/api/categories",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "route": "/api/products",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/api/categories",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/me",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/me",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/me",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/me",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/users/23",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/me",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "route": "/api/auth/login",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/users/23",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/me",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/users/23",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/me",
+      "status": 401
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/users/23",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/categories",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/products",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/api/reservations/reserve",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/reservations/35",
+      "status": 403
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/reservations/35",
+      "status": 403
+    },
+    {
+      "method": "POST",
+      "route": "/api/reservations/35/cancel",
+      "status": 403
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/reservations/35",
+      "status": 403
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/reservations/35",
+      "status": 403
+    },
+    {
+      "method": "POST",
+      "route": "/api/reservations/reserve",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "route": "/api/products/20",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/api/reservations/35",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/reservations/35/cancel",
+      "status": 204
+    },
+    {
+      "method": "POST",
+      "route": "/api/reservations/35/cancel",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "route": "/api/products/20",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/reservations/reserve",
+      "status": 409
+    },
+    {
+      "method": "OPTIONS",
+      "route": "/api/profiles/me",
+      "status": 204
+    },
+    {
+      "method": "OPTIONS",
+      "route": "/api/profiles/me",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/profiles/me",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "route": "/swagger/v1/swagger.json",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/api/roles?page=1&pageSize=1",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/roles",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/roles/9",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "route": "/api/roles/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/roles/9",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/roles/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/roles/9",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/roles/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/roles/9",
+      "status": 404
+    },
+    {
+      "method": "PUT",
+      "route": "/api/roles/9",
+      "status": 404
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/roles/9",
+      "status": 404
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/roles/9",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "route": "/api/users?page=1&pageSize=1",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/users",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/users/25",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "route": "/api/users/25",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/users/25",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/users/25",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/users/25",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/users/25",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/users/25",
+      "status": 404
+    },
+    {
+      "method": "PUT",
+      "route": "/api/users/25",
+      "status": 404
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/users/25",
+      "status": 404
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/users/25",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "route": "/api/categories?page=1&pageSize=1",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/categories",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/categories/9",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "route": "/api/categories/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/categories/9",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/categories/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/categories/9",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/categories/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/categories/9",
+      "status": 404
+    },
+    {
+      "method": "PUT",
+      "route": "/api/categories/9",
+      "status": 404
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/categories/9",
+      "status": 404
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/categories/9",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "route": "/api/products?page=1&pageSize=1",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/products",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/products/21",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "route": "/api/products/21",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/products/21",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/products/21",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/products/21",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/products/21",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/products/21",
+      "status": 404
+    },
+    {
+      "method": "PUT",
+      "route": "/api/products/21",
+      "status": 404
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/products/21",
+      "status": 404
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/products/21",
+      "status": 404
+    },
+    {
+      "method": "POST",
+      "route": "/api/users",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/carts?page=1&pageSize=1",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/carts",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/carts/19",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "route": "/api/carts/19",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/carts/19",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/carts/19",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/carts/19",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/carts/19",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/carts/19",
+      "status": 404
+    },
+    {
+      "method": "PUT",
+      "route": "/api/carts/19",
+      "status": 404
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/carts/19",
+      "status": 404
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/carts/19",
+      "status": 404
+    },
+    {
+      "method": "POST",
+      "route": "/api/carts",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/cartitems?page=1&pageSize=1",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/cartitems",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/cartitems/9",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "route": "/api/cartitems/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/cartitems/9",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/cartitems/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/cartitems/9",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/cartitems/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/cartitems/9",
+      "status": 404
+    },
+    {
+      "method": "PUT",
+      "route": "/api/cartitems/9",
+      "status": 404
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/cartitems/9",
+      "status": 404
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/cartitems/9",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "route": "/api/orders?page=1&pageSize=1",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/orders",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/orders/16",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "route": "/api/orders/16",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/orders/16",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/orders/16",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/orders/16",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/orders/16",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/orders/16",
+      "status": 404
+    },
+    {
+      "method": "PUT",
+      "route": "/api/orders/16",
+      "status": 404
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/orders/16",
+      "status": 404
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/orders/16",
+      "status": 404
+    },
+    {
+      "method": "POST",
+      "route": "/api/orders",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/orderitems?page=1&pageSize=1",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/orderitems",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/orderitems/9",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "route": "/api/orderitems/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/orderitems/9",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/orderitems/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/orderitems/9",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/orderitems/9",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/orderitems/9",
+      "status": 404
+    },
+    {
+      "method": "PUT",
+      "route": "/api/orderitems/9",
+      "status": 404
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/orderitems/9",
+      "status": 404
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/orderitems/9",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "route": "/api/reservations?page=1&pageSize=1",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/api/reservations",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "route": "/api/reservations/36",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "route": "/api/reservations/36",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/reservations/36",
+      "status": 200
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/reservations/36",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/reservations/36",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/reservations/36",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "route": "/api/reservations/36",
+      "status": 404
+    },
+    {
+      "method": "PUT",
+      "route": "/api/reservations/36",
+      "status": 404
+    },
+    {
+      "method": "PATCH",
+      "route": "/api/reservations/36",
+      "status": 404
+    },
+    {
+      "method": "DELETE",
+      "route": "/api/reservations/36",
+      "status": 404
+    }
+  ],
+  "rateLimitStatuses": [
+    401,
+    401,
+    401,
+    429,
+    429,
+    429
+  ],
+  "retryAfter": "60",
+  "crudEntities": 9,
+  "swaggerSelectiveSecurity": true,
+  "jwtValidation": [
+    "signature",
+    "issuer",
+    "audience",
+    "expiry",
+    "activeUser",
+    "currentRole"
+  ],
+  "corsPreflight": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "webshop-security-verification",
+  "private": true,
+  "scripts": {
+    "test:api": "node verify-api.cjs",
+    "test:browser": "node verify-browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

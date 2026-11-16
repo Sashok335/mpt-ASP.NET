@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "launcher": true,
+  "ports": [
+    5386,
+    5173,
+    5174
+  ],
+  "noTestRecords": true,
+  "originalStockRestored": true,
+  "legacyHashLogin": 401
+}

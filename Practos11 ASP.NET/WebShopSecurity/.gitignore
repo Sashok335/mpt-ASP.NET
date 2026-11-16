@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+Client/node_modules/
+Client/dist/
+*.log
+jwt-signing-key.txt
+development-accounts.json
+development-extra-accounts.json
+.DS_Store
